@@ -94,9 +94,9 @@
 <summary>⚡ My recent Github Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Release 2026.11.01-2225](https://github.com/Parajulibkrm/macos-nepali-input-tool/releases/tag/release-2026.11.01-2225) in [Parajulibkrm/macos-nepali-input-tool](https://github.com/Parajulibkrm/macos-nepali-input-tool)
-2. ❗️ Opened issue [#10](https://github.com/muety/muety/issues/10) in [muety/muety](https://github.com/muety/muety)
-3. 🗣 Commented on [#18](https://github.com/Parajulibkrm/Parajulibkrm/issues/18) in [Parajulibkrm/Parajulibkrm](https://github.com/Parajulibkrm/Parajulibkrm)
+1. 🚀 Published release [Sangeet v0.5.2](https://github.com/Parajulibkrm/Sangeet/releases/tag/v0.5.2) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
+2. 🎉 Merged PR [#1](https://github.com/Parajulibkrm/Sangeet/pull/1) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
+3. 💪 Opened PR [#1](https://github.com/Parajulibkrm/Sangeet/pull/1) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
 4. ❗️ Reopened issue [#18](https://github.com/Parajulibkrm/Parajulibkrm/issues/18) in [Parajulibkrm/Parajulibkrm](https://github.com/Parajulibkrm/Parajulibkrm)
 <!--END_SECTION:activity-->
 
