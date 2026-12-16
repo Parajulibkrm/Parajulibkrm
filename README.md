@@ -94,10 +94,10 @@
 <summary>⚡ My recent Github Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Sangeet v0.5.2](https://github.com/Parajulibkrm/Sangeet/releases/tag/v0.5.2) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
-2. 🎉 Merged PR [#1](https://github.com/Parajulibkrm/Sangeet/pull/1) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
-3. 💪 Opened PR [#1](https://github.com/Parajulibkrm/Sangeet/pull/1) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
-4. ❗️ Reopened issue [#18](https://github.com/Parajulibkrm/Parajulibkrm/issues/18) in [Parajulibkrm/Parajulibkrm](https://github.com/Parajulibkrm/Parajulibkrm)
+1. 🚀 Published release [Sangeet v0.6.0](https://github.com/Parajulibkrm/Sangeet/releases/tag/v0.6.0) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
+2. 🚀 Published release [Sangeet v0.5.2](https://github.com/Parajulibkrm/Sangeet/releases/tag/v0.5.2) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
+3. 🎉 Merged PR [#1](https://github.com/Parajulibkrm/Sangeet/pull/1) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
+4. 💪 Opened PR [#1](https://github.com/Parajulibkrm/Sangeet/pull/1) in [Parajulibkrm/Sangeet](https://github.com/Parajulibkrm/Sangeet)
 <!--END_SECTION:activity-->
 
 
